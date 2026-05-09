@@ -1,0 +1,8 @@
+{
+  "crons": [
+    { "path": "/api/cron-run?secret=$CRON_SECRET", "schedule": "0 8 * * 1-5" },
+    { "path": "/api/cron-run?secret=$CRON_SECRET", "schedule": "0 19 * * 1-5" },
+    { "path": "/api/cron-run?secret=$CRON_SECRET", "schedule": "0 18 * * 0" },
+    { "path": "/api/cron-run?secret=$CRON_SECRET", "schedule": "30 18 * * 0" }
+  ]
+}
